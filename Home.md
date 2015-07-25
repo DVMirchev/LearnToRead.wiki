@@ -1,12 +1,12 @@
-*Welcome to the LearnToRead wiki!
+#Welcome to the LearnToRead wiki!
 
 Here is how its going to be.
 
-*Note!
+#Note!
 My main language is Bulgarian so at start it will be optimized for Bulgarian.
 
-*Interface:
-**Input:
+#Interface:
+##Input:
 
 Two edit boxes and two check boxes:
 
@@ -15,11 +15,11 @@ One edit box for the consonants
 
 Two check boxes that will add additional syllable
 
-**Output:
+##Output:
 
 One edit box for the constructed syllables
 
-**Control
+##Control
 
 One button for generating next syllable
 
