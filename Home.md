@@ -1,7 +1,5 @@
 #Welcome to the LearnToRead wiki!
 
-Here is how its going to be.
-
 #Note!
 My main language is Bulgarian so at start it will be optimized for Bulgarian.
 
@@ -19,7 +17,7 @@ Two check boxes that will add additional syllable
 
 One edit box for the constructed syllables
 
-##Control
+##Control:
 
 One button for generating next syllable
 
